@@ -1,0 +1,41 @@
+.user{
+    padding: 20px;
+    text-align: center;
+}
+.email{
+    padding: 20px;
+    text-align: center;
+}
+
+.stb{
+    border: 2px solid red;
+
+
+}
+.dob{
+    padding: 20px;
+    text-align: center;
+}
+.comment{
+    padding: 20px;
+    text-align: center;
+}
+.colorPikar{
+    padding: 20px;
+    text-align: center;
+}
+
+.reset{
+    background-color: blue;
+    color: white;
+
+}
+
+.submit{
+    background-color: blue;
+    color: white;
+}
+
+.btn{
+    text-align: center;
+}
